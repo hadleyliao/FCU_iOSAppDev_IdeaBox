@@ -20,9 +20,9 @@ class Idea: Identifiable {
         // control + m 鍵 可以格式化換行
         id: UUID = UUID(),
         title: String,
-        detail: String,
+        detail: String = "",
         isCompleted: Bool = false,
-        sortOrder: Int
+        sortOrder: Int = 0
     ) {
         self.id = id
         self.title = title
