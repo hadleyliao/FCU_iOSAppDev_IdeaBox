@@ -10,17 +10,17 @@ import SwiftData
 
 @Model
 class Idea: Identifiable {
-    var id: UUID
-    var title: String
-    var detail: String
-    var isCompleted: Bool
+    var id: UUID = UUID()
+    var title: String = ""
+    var detail: String?
+    var isCompleted: Bool = false
     var sortOrder: Int
 
     init(
         // control + m 鍵 可以格式化換行
         id: UUID = UUID(),
         title: String,
-        detail: String = "",
+        detail: String? = nil,
         isCompleted: Bool = false,
         sortOrder: Int = 0
     ) {
