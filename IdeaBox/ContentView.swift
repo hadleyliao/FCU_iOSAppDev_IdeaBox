@@ -4,10 +4,11 @@
 //
 //  Created by Harry Ng on 10/1/25.
 //
+// 【１】先去添加函式庫
 
 import SwiftUI
 import SwiftData
-import SwiftUINavigation
+import SwiftUINavigation // 【２】先引入
 
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
@@ -27,15 +28,18 @@ struct ContentView: View {
                 SearchView(destination: $destination)
             }
         }
+        // 【４】開始用
         .sheet(item: $destination.addNew) { _ in
             AddIdeaSheet(ideaToEdit: nil)
         }
         .sheet(item: $destination.edit) { idea in
             AddIdeaSheet(ideaToEdit: idea)
         }
+        
     }
 }
 
+//【３】用這個
 @CasePathable
 enum Destination: Identifiable {
     case addNew(Idea)

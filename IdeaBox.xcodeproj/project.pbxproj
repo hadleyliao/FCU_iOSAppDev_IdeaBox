@@ -7,7 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		06D3BFB92EC2191200D0574B /* SwiftUINavigation in Frameworks */ = {isa = PBXBuildFile; productRef = 06D3BFB82EC2191200D0574B /* SwiftUINavigation */; };
+		AC1A9B2B2ED5875D00D7452F /* Dependencies in Frameworks */ = {isa = PBXBuildFile; productRef = AC1A9B2A2ED5875D00D7452F /* Dependencies */; };
+		AC1A9B312ED58CAB00D7452F /* SwiftDate in Frameworks */ = {isa = PBXBuildFile; productRef = AC1A9B302ED58CAB00D7452F /* SwiftDate */; };
+		AC1A9B342ED58CF700D7452F /* SwiftUINavigation in Frameworks */ = {isa = PBXBuildFile; productRef = AC1A9B332ED58CF700D7452F /* SwiftUINavigation */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -69,7 +71,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				06D3BFB92EC2191200D0574B /* SwiftUINavigation in Frameworks */,
+				AC1A9B312ED58CAB00D7452F /* SwiftDate in Frameworks */,
+				AC1A9B2B2ED5875D00D7452F /* Dependencies in Frameworks */,
+				AC1A9B342ED58CF700D7452F /* SwiftUINavigation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -130,7 +134,9 @@
 			);
 			name = IdeaBox;
 			packageProductDependencies = (
-				06D3BFB82EC2191200D0574B /* SwiftUINavigation */,
+				AC1A9B2A2ED5875D00D7452F /* Dependencies */,
+				AC1A9B302ED58CAB00D7452F /* SwiftDate */,
+				AC1A9B332ED58CF700D7452F /* SwiftUINavigation */,
 			);
 			productName = IdeaBox;
 			productReference = 061A80D22E8D781300063A2A /* IdeaBox.app */;
@@ -215,7 +221,9 @@
 			mainGroup = 061A80C92E8D781300063A2A;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				06D3BFB72EC2191200D0574B /* XCRemoteSwiftPackageReference "swiftui-navigation" */,
+				AC1A9B292ED5875D00D7452F /* XCRemoteSwiftPackageReference "swift-dependencies" */,
+				AC1A9B2F2ED58C8D00D7452F /* XCRemoteSwiftPackageReference "SwiftDate" */,
+				AC1A9B322ED58CF700D7452F /* XCRemoteSwiftPackageReference "swiftui-navigation" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 061A80D32E8D781300063A2A /* Products */;
@@ -608,9 +616,25 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		06D3BFB72EC2191200D0574B /* XCRemoteSwiftPackageReference "swiftui-navigation" */ = {
+		AC1A9B292ED5875D00D7452F /* XCRemoteSwiftPackageReference "swift-dependencies" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/pointfreeco/swiftui-navigation.git";
+			repositoryURL = "https://github.com/pointfreeco/swift-dependencies";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.10.0;
+			};
+		};
+		AC1A9B2F2ED58C8D00D7452F /* XCRemoteSwiftPackageReference "SwiftDate" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/malcommac/SwiftDate";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+		AC1A9B322ED58CF700D7452F /* XCRemoteSwiftPackageReference "swiftui-navigation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swiftui-navigation";
 			requirement = {
 				kind = upToNextMajorVersion;
 				minimumVersion = 1.5.5;
@@ -619,9 +643,19 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		06D3BFB82EC2191200D0574B /* SwiftUINavigation */ = {
+		AC1A9B2A2ED5875D00D7452F /* Dependencies */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 06D3BFB72EC2191200D0574B /* XCRemoteSwiftPackageReference "swiftui-navigation" */;
+			package = AC1A9B292ED5875D00D7452F /* XCRemoteSwiftPackageReference "swift-dependencies" */;
+			productName = Dependencies;
+		};
+		AC1A9B302ED58CAB00D7452F /* SwiftDate */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC1A9B2F2ED58C8D00D7452F /* XCRemoteSwiftPackageReference "SwiftDate" */;
+			productName = SwiftDate;
+		};
+		AC1A9B332ED58CF700D7452F /* SwiftUINavigation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC1A9B322ED58CF700D7452F /* XCRemoteSwiftPackageReference "swiftui-navigation" */;
 			productName = SwiftUINavigation;
 		};
 /* End XCSwiftPackageProductDependency section */
